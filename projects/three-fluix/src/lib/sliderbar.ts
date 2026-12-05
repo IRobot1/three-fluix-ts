@@ -188,7 +188,6 @@ export class UISliderbar extends UIEntry {
       dragging = true
     });
     slidermesh.addEventListener(PointerEventType.DRAGEND, () => {
-      if (this.disabled) return
       document.body.style.cursor = 'default'
       dragging = false
     });
